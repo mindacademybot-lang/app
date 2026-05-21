@@ -1,0 +1,6 @@
+{
+  "name": "Cashier Asset Tracker",
+  "description": "An offline-first Android Cashier and Asset/Tool locker management system using CameraX, ML Kit, and local Room DB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
